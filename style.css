@@ -1,0 +1,493 @@
+
+/* UMUMIY SOZLAMALAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263449;
+    line-height: 1.7;
+    background: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+.header {
+    background: #ffffff;
+    padding: 18px 0;
+    border-bottom: 1px solid #e8edf3;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 19px;
+    font-weight: bold;
+    color: #173b70;
+    white-space: nowrap;
+}
+
+.logo-icon {
+    width: 42px;
+    height: 42px;
+    background: #1765bd;
+    color: white;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+}
+
+.logo b {
+    color: #1684c7;
+}
+
+.navigation {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    color: #334155;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: #1684c7;
+}
+
+/* BANNER */
+.hero {
+    background: linear-gradient(120deg, #12366b, #087eae);
+    color: white;
+    padding: 90px 0;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: #25a7dc;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero .eyebrow {
+    color: #a9e3ff;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: #e0edff;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 13px 26px;
+    background: #ffffff;
+    color: #14528e;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #dceeff;
+    transform: translateY(-3px);
+}
+
+.hero-visual {
+    width: 300px;
+    height: 300px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.hero-card {
+    width: 260px;
+    padding: 35px 20px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.book-icon {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+.hero-card h3 {
+    font-size: 22px;
+}
+
+.hero-card p {
+    font-size: 14px;
+    margin: 10px 0 0;
+}
+
+/* SECTION */
+.section {
+    padding: 75px 0;
+}
+
+.light-section {
+    background: #f4f8fc;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color: #183d70;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #718096;
+}
+
+.about-text {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    color: #64748b;
+    font-size: 17px;
+}
+
+/* TA'LIM KARTALARI */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.info-card {
+    padding: 28px;
+    background: white;
+    border: 1px solid #e7edf4;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(30,70,120,0.1);
+}
+
+.card-icon {
+    width: 45px;
+    height: 45px;
+    background: #e4f2ff;
+    color: #1675bd;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    color: #173b70;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    color: #718096;
+    font-size: 14px;
+}
+
+/* YANGILIKLAR */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.news-card {
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    transition: 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.news-image {
+    height: 170px;
+    display: grid;
+    place-items: center;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.news-one {
+    background: linear-gradient(135deg, #1765bd, #46a8dc);
+}
+
+.news-two {
+    background: linear-gradient(135deg, #234d83, #4a80b8);
+}
+
+.news-three {
+    background: linear-gradient(135deg, #087eae, #41b4c9);
+}
+
+.news-content {
+    padding: 23px;
+}
+
+.news-category {
+    color: #1684c7;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.news-content h3 {
+    margin: 10px 0;
+    color: #173b70;
+    font-size: 19px;
+}
+
+.news-content p {
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.news-content a {
+    color: #1684c7;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* HUJJATLAR */
+.document-list {
+    max-width: 900px;
+    margin: auto;
+}
+
+.document-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #e8edf3;
+}
+
+.document-icon {
+    background: #e7f1ff;
+    color: #1765bd;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.document-item h3 {
+    color: #173b70;
+    font-size: 16px;
+}
+
+.document-item p {
+    color: #8995a5;
+    font-size: 13px;
+}
+
+.document-status {
+    margin-left: auto;
+    color: #718096;
+    font-size: 12px;
+}
+
+/* ALOQA */
+.contact-section {
+    background: #173b70;
+    color: white;
+    padding: 60px 0;
+}
+
+.contact-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.contact-content h2 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.contact-content p {
+    color: #d5e3f5;
+}
+
+.contact-details {
+    padding: 20px;
+    border-left: 2px solid #3b9ed1;
+}
+
+.contact-details p {
+    margin: 7px 0;
+}
+
+/* FOOTER */
+.footer {
+    background: #102b50;
+    padding: 22px 0;
+    color: #cbd5e1;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    font-size: 13px;
+}
+
+.footer a {
+    color: white;
+}
+
+/* TELEFON VA PLANSHEТ */
+@media (max-width: 900px) {
+    .header-content {
+        flex-direction: column;
+    }
+
+    .navigation {
+        justify-content: center;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-visual {
+        width: 100%;
+        height: auto;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .cards,
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .document-item {
+        flex-wrap: wrap;
+    }
+
+    .document-status {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .contact-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .contact-details {
+        border-left: none;
+        border-top: 2px solid #3b9ed1;
+        padding-left: 0;
+        width: 100%;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navigation {
+        gap: 12px;
+    }
+}
